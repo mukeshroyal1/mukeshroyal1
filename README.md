@@ -1,12 +1,8 @@
-<div align="center">
+# Mukesh Royal
 
-<br/>
+I'm currently a student at **Queen's University**, an incoming at **AMD**, and was previously a AI Developer at **BlackBerry** and Software Engineer at **PatentWatch (YC F25)**
 
-</div>
+Checkout some of my projects below, my favourites are my PowerLeaf, BehavViewer, and DigitalTwin
 
-- 🎮 I am a Software Engineer
-- 🧐 Interested in everything AI/ML
-- 🌱 Currently learning Agentic AI and React
-- ❤️ Open Source Software
+Beyond programming, I love nature, video games, and running
 
-<br/> <div align="center">
